@@ -18,3 +18,5 @@
 - Python
 - JSON
 - Git
+
+Git pull practice
