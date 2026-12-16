@@ -1,4 +1,4 @@
-# Job Management System
+# Job Management System - Version A
 
 一个使用 Python 开发的个人求职记录管理系统。
 
